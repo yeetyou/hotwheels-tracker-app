@@ -3266,7 +3266,7 @@
   "gid://shopify/Product/9085480304845": {
     "title": "Hot Wheels Premium Car Culture Eurospeed McLaren Solus GT",
     "handle": "hot-wheels-premium-car-culture-eurospeed-mclaren-solus-gt-1-jbk78",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9085480894669": {
@@ -3674,7 +3674,7 @@
   "gid://shopify/Product/9096453030093": {
     "title": "Hot Wheels Premium McLaren 2025 Formula 1\u00ae Team #81",
     "handle": "hot-wheels-premium-mclaren-formula-1-team-jkd81",
-    "available": true,
+    "available": false,
     "price": 10.0
   },
   "gid://shopify/Product/9096453095629": {
@@ -3764,7 +3764,7 @@
   "gid://shopify/Product/9101684474061": {
     "title": "Hot Wheels Premium Car Culture Thrill Climbers Lancia Delta S4",
     "handle": "hot-wheels-premium-car-culture-jkf01",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9101684506829": {
@@ -4412,7 +4412,7 @@
   "gid://shopify/Product/9125812797645": {
     "title": "Hot Wheels Premium 2025 Formula 1\u00ae Mercedes-AMG PETRONAS Team #12",
     "handle": "hot-wheels-premium-2025-formula-1-mercedes-amg-petronas-team-12-jkd92",
-    "available": true,
+    "available": false,
     "price": 10.0
   },
   "gid://shopify/Product/9125812830413": {
