@@ -3920,7 +3920,7 @@
   "gid://shopify/Product/9106641518797": {
     "title": "Hot Wheels Premium Collector Display Set",
     "handle": "hot-wheels-premium-collector-display-set-jhw43",
-    "available": true,
+    "available": false,
     "price": 40.0
   },
   "gid://shopify/Product/9106641584333": {
@@ -4856,7 +4856,7 @@
   "gid://shopify/Product/9151995478221": {
     "title": "Hot Wheels 2026 Formula 1\u00ae Season Display Set",
     "handle": "hot-wheels-2026-formula-1-season-display-set-jrb41",
-    "available": false,
+    "available": true,
     "price": 220.0
   }
 }
