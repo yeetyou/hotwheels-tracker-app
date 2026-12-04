@@ -3086,7 +3086,7 @@
   "gid://shopify/Product/9052967239885": {
     "title": "Hot Wheels Premium Fast & Furious Lamborghini LM002",
     "handle": "hot-wheels-premium-fast-furious-lamborghini-lm002-jbl86",
-    "available": false,
+    "available": true,
     "price": 8.0
   },
   "gid://shopify/Product/9052992372941": {
@@ -3308,7 +3308,7 @@
   "gid://shopify/Product/9089183809741": {
     "title": "Hot Wheels Premium Car Culture EuroSpeed Bugatti Bolide",
     "handle": "hot-wheels-premium-car-culture-bugatti-bolide-jbk79",
-    "available": false,
+    "available": true,
     "price": 8.0
   },
   "gid://shopify/Product/9090237923533": {
@@ -3896,7 +3896,7 @@
   "gid://shopify/Product/9106641322189": {
     "title": "Hot Wheels Premium Car Culture 2008 Mercedes-Benz CLK 63 AMG Black Series / S\u00e9rie",
     "handle": "hot-wheels-premium-car-culture-jkf29",
-    "available": false,
+    "available": true,
     "price": 8.0
   },
   "gid://shopify/Product/9106641387725": {
@@ -3920,7 +3920,7 @@
   "gid://shopify/Product/9106641518797": {
     "title": "Hot Wheels Premium Collector Display Set",
     "handle": "hot-wheels-premium-collector-display-set-jhw43",
-    "available": false,
+    "available": true,
     "price": 40.0
   },
   "gid://shopify/Product/9106641584333": {
