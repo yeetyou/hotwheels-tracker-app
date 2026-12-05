@@ -4358,7 +4358,7 @@
   "gid://shopify/Product/9123032498381": {
     "title": "Mattel Brick Shop Hot Wheels '84 Audi Sport quattro Building Set",
     "handle": "mattel-brick-shop-hot-wheels-84-audi-sport-quattro-jlk39",
-    "available": true,
+    "available": false,
     "price": 60.0
   },
   "gid://shopify/Product/9123767615693": {
@@ -4532,7 +4532,7 @@
   "gid://shopify/Product/9127766130893": {
     "title": "Hot Wheels Premium Car Culture Cyberpunk 2077 2-Pack",
     "handle": "hot-wheels-premium-car-culture-2-pack-quadra-turbo-r-v-tech-porsche-930-jhw53",
-    "available": true,
+    "available": false,
     "price": 16.0
   },
   "gid://shopify/Product/9127766163661": {
