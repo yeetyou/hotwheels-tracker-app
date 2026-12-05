@@ -3896,7 +3896,7 @@
   "gid://shopify/Product/9106641322189": {
     "title": "Hot Wheels Premium Car Culture 2008 Mercedes-Benz CLK 63 AMG Black Series / S\u00e9rie",
     "handle": "hot-wheels-premium-car-culture-jkf29",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9106641387725": {
@@ -4460,7 +4460,7 @@
   "gid://shopify/Product/9125922832589": {
     "title": "Hot Wheels Premium Boulevard '66 Super Nova",
     "handle": "hot-wheels-premium-boulevard-66-super-nova-jhw35",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9125922930893": {
@@ -4532,7 +4532,7 @@
   "gid://shopify/Product/9127766130893": {
     "title": "Hot Wheels Premium Car Culture Cyberpunk 2077 2-Pack",
     "handle": "hot-wheels-premium-car-culture-2-pack-quadra-turbo-r-v-tech-porsche-930-jhw53",
-    "available": false,
+    "available": true,
     "price": 16.0
   },
   "gid://shopify/Product/9127766163661": {
