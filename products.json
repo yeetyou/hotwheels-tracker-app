@@ -3086,7 +3086,7 @@
   "gid://shopify/Product/9052967239885": {
     "title": "Hot Wheels Premium Fast & Furious Lamborghini LM002",
     "handle": "hot-wheels-premium-fast-furious-lamborghini-lm002-jbl86",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9052992372941": {
@@ -4352,7 +4352,7 @@
   "gid://shopify/Product/9123011592397": {
     "title": "Mattel Brick Shop Hot Wheels Halo UNSC M12 Warthog Building Set",
     "handle": "mattel-brick-shop-hot-wheels-halo-unsc-m12-warthog-building-set-jnp49",
-    "available": false,
+    "available": true,
     "price": 76.0
   },
   "gid://shopify/Product/9123032498381": {
@@ -4460,7 +4460,7 @@
   "gid://shopify/Product/9125922832589": {
     "title": "Hot Wheels Premium Boulevard '66 Super Nova",
     "handle": "hot-wheels-premium-boulevard-66-super-nova-jhw35",
-    "available": false,
+    "available": true,
     "price": 8.0
   },
   "gid://shopify/Product/9125922930893": {
