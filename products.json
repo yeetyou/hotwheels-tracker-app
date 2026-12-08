@@ -4364,7 +4364,7 @@
   "gid://shopify/Product/9123767615693": {
     "title": "Hot Wheels Elite 64 Mazda RX-7 Liberty Walk",
     "handle": "hot-wheels-elite-64-mazda-rx-7-liberty-walk-jcp43",
-    "available": true,
+    "available": false,
     "price": 11.0
   },
   "gid://shopify/Product/9123767648461": {
@@ -4460,7 +4460,7 @@
   "gid://shopify/Product/9125922832589": {
     "title": "Hot Wheels Premium Boulevard '66 Super Nova",
     "handle": "hot-wheels-premium-boulevard-66-super-nova-jhw35",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9125922930893": {
@@ -4844,7 +4844,7 @@
   "gid://shopify/Product/9148766126285": {
     "title": "Hot Wheels RLC Exclusive Ferrari 312 P",
     "handle": "hot-wheels-red-line-club-ferrari-312p-jpm48",
-    "available": true,
+    "available": false,
     "price": 28.0
   },
   "gid://shopify/Product/9150543495373": {
