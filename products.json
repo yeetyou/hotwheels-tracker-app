@@ -4868,7 +4868,7 @@
   "gid://shopify/Product/9156232020173": {
     "title": "Hot Wheels Premium Car Culture Mountain Drifters Nissan Silvia (S13)",
     "handle": "hot-wheels-premium-car-culture-nissan-silvia-s13-jrp82",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9156232052941": {
@@ -4886,7 +4886,7 @@
   "gid://shopify/Product/9156232118477": {
     "title": "Hot Wheels Premium Car Culture Mountain Drifters Toyota Stout Drift Truck",
     "handle": "hot-wheels-premium-car-culture-toyota-stout-drift-truck-jrp83",
-    "available": true,
+    "available": false,
     "price": 8.0
   }
 }
