@@ -3236,7 +3236,7 @@
   "gid://shopify/Product/9081363005645": {
     "title": "Hot Wheels Elite 64 Porsche 963",
     "handle": "hot-wheels-elite-64-porsche-963-jcp46",
-    "available": false,
+    "available": true,
     "price": 22.0
   },
   "gid://shopify/Product/9081363136717": {
@@ -4016,7 +4016,7 @@
   "gid://shopify/Product/9108577222861": {
     "title": "Hot Wheels Premium Mercedes 2025 Formula 1\u00ae Team #63 & Team #12",
     "handle": "hot-wheels-premium-mercedes-2025-formula-1-team-63-team-12-jmm93",
-    "available": true,
+    "available": false,
     "price": 25.0
   },
   "gid://shopify/Product/9108577288397": {
@@ -4874,7 +4874,7 @@
   "gid://shopify/Product/9156232052941": {
     "title": "Hot Wheels Premium  Car Culture Mountain Drifters 1995 Mitsubishi Lancer Evolution III",
     "handle": "hot-wheels-premium-car-culture-1995-mitsubishi-lancer-evolution-iii-jrp71",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9156232085709": {
