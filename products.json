@@ -3560,7 +3560,7 @@
   "gid://shopify/Product/9096451883213": {
     "title": "Hot Wheels Premium Boulevard Ford RS200",
     "handle": "hot-premium-wheels-boulevard-ford-rs200-jbl29",
-    "available": false,
+    "available": true,
     "price": 6.5
   },
   "gid://shopify/Product/9096451948749": {
@@ -3890,13 +3890,13 @@
   "gid://shopify/Product/9106641289421": {
     "title": "Hot Wheels Premium Car Culture 2019 Jeep Grand Cherokee Trackhawk",
     "handle": "hot-wheels-premium-car-culture-jkf28",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9106641322189": {
     "title": "Hot Wheels Premium Car Culture 2008 Mercedes-Benz CLK 63 AMG Black Series / S\u00e9rie",
     "handle": "hot-wheels-premium-car-culture-jkf29",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9106641387725": {
