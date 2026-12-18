@@ -3782,7 +3782,7 @@
   "gid://shopify/Product/9101686997197": {
     "title": "Hot Wheels Elite 64 Mod Shop \u201924 Jeep Gladiator",
     "handle": "hot-wheels-elite64-mod-shop-24-jeep-gladiator-hwr96",
-    "available": true,
+    "available": false,
     "price": 37.0
   },
   "gid://shopify/Product/9104112025805": {
@@ -4418,7 +4418,7 @@
   "gid://shopify/Product/9125812830413": {
     "title": "Hot Wheels Premium 2025 Formula 1\u00ae MoneyGram Haas Team #87",
     "handle": "hot-wheels-premium-2025-formula-1-moneygram-haas-team-87-jkd90",
-    "available": true,
+    "available": false,
     "price": 10.0
   },
   "gid://shopify/Product/9125812863181": {
@@ -4604,7 +4604,7 @@
   "gid://shopify/Product/9134559822029": {
     "title": "Hot Wheels Premium KICK Sauber 2025 Formula 1\u00ae Team #27 Nico H\u00fclkenberg & Team #5 Gabriel Bortoleto",
     "handle": "hot-wheels-premium-kick-sauber-2025-formula-1-team-27-team-5-jmm92",
-    "available": true,
+    "available": false,
     "price": 25.0
   },
   "gid://shopify/Product/9134559854797": {
