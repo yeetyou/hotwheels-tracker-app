@@ -3464,7 +3464,7 @@
   "gid://shopify/Product/9093472944333": {
     "title": "Hot Wheels Premium Boulevard Mitsubishi Pajero Evolution",
     "handle": "hot-wheels-premium-car-culture-mitsubishi-pajero-evolution-jbl26",
-    "available": false,
+    "available": true,
     "price": 6.5
   },
   "gid://shopify/Product/9093473730765": {
@@ -4322,7 +4322,7 @@
   "gid://shopify/Product/9120264552653": {
     "title": "Hot Wheels RLC Exclusive 1985 Audi Sport quattro S1",
     "handle": "hot-wheels-rlc-exclusive-1985-audi-sport-quattro-s1-jjy70",
-    "available": true,
+    "available": false,
     "price": 28.0
   },
   "gid://shopify/Product/9122543370445": {
@@ -4340,7 +4340,7 @@
   "gid://shopify/Product/9122906079437": {
     "title": "Hot Wheels Premium Car Culture A\u00e9ro Styles LB Super Silhouette Nissan Silvia (S15)",
     "handle": "hot-wheels-premium-car-culture-lb-super-silhouette-nissan-silvia-s15-jkf34",
-    "available": false,
+    "available": true,
     "price": 8.0
   },
   "gid://shopify/Product/9122906144973": {
