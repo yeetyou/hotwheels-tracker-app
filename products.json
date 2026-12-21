@@ -3464,7 +3464,7 @@
   "gid://shopify/Product/9093472944333": {
     "title": "Hot Wheels Premium Boulevard Mitsubishi Pajero Evolution",
     "handle": "hot-wheels-premium-car-culture-mitsubishi-pajero-evolution-jbl26",
-    "available": true,
+    "available": false,
     "price": 6.5
   },
   "gid://shopify/Product/9093473730765": {
@@ -4340,7 +4340,7 @@
   "gid://shopify/Product/9122906079437": {
     "title": "Hot Wheels Premium Car Culture A\u00e9ro Styles LB Super Silhouette Nissan Silvia (S15)",
     "handle": "hot-wheels-premium-car-culture-lb-super-silhouette-nissan-silvia-s15-jkf34",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9122906144973": {
@@ -4862,7 +4862,7 @@
   "gid://shopify/Product/9156231987405": {
     "title": "Hot Wheels Premium Car Culture Mountain Drifters LB-Kaido Works Nissan R32 Skyline GT-R",
     "handle": "hot-wheels-premium-car-culture-lb-kaido-works-nissan-r32-skyline-gt-r-jrp81",
-    "available": false,
+    "available": true,
     "price": 8.0
   },
   "gid://shopify/Product/9156232020173": {
@@ -4874,7 +4874,7 @@
   "gid://shopify/Product/9156232052941": {
     "title": "Hot Wheels Premium  Car Culture Mountain Drifters 1995 Mitsubishi Lancer Evolution III",
     "handle": "hot-wheels-premium-car-culture-1995-mitsubishi-lancer-evolution-iii-jrp71",
-    "available": false,
+    "available": true,
     "price": 8.0
   },
   "gid://shopify/Product/9156232085709": {
@@ -4886,7 +4886,7 @@
   "gid://shopify/Product/9156232118477": {
     "title": "Hot Wheels Premium Car Culture Mountain Drifters Toyota Stout Drift Truck",
     "handle": "hot-wheels-premium-car-culture-toyota-stout-drift-truck-jrp83",
-    "available": false,
+    "available": true,
     "price": 8.0
   }
 }
