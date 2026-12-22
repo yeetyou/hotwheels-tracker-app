@@ -3662,7 +3662,7 @@
   "gid://shopify/Product/9096452866253": {
     "title": "Hot Wheels Premium Fast & Furious Toyota FJ Cruiser",
     "handle": "hot-wheels-premium-fast-furious-toyota-fj-cruiser-jhw69",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9096452964557": {
@@ -3758,7 +3758,7 @@
   "gid://shopify/Product/9101684441293": {
     "title": "Hot Wheels Premium Car Culture Thrill Climbers Porsche 914 Safari",
     "handle": "hot-wheels-premium-car-culture-jkf22",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9101684474061": {
@@ -3878,7 +3878,7 @@
   "gid://shopify/Product/9106188075213": {
     "title": "Hot Wheels Premium Atlassian Williams Racing 2025 Formula 1\u00ae Team #55",
     "handle": "hot-wheels-premium-formula-1-jkd85",
-    "available": true,
+    "available": false,
     "price": 10.0
   },
   "gid://shopify/Product/9106479710413": {
@@ -4142,7 +4142,7 @@
   "gid://shopify/Product/9113028985037": {
     "title": "Hot Wheels Premium Boulevard 1967 Jeepster Commando",
     "handle": "hot-wheels-premium-boulevard-jhw29",
-    "available": true,
+    "available": false,
     "price": 8.0
   },
   "gid://shopify/Product/9113029083341": {
